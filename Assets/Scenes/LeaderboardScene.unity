@@ -587,10 +587,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3c05ecb954b0db442a207323e959d4fb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LeaderboardManager
-  leaderboardContent: {fileID: 292611908}
-  leaderboardRowPrefab: {fileID: 8011519869273827128, guid: 5e2f53bded3af4649b58ed63f64b3caf, type: 3}
-  defaultAvatar: {fileID: 1393934151557472553, guid: be1c01428b63ec5489de64cd62e70f1b, type: 3}
-  maxEntries: 10
+  leaderboardContent: {fileID: 0}
+  leaderboardRowPrefab: {fileID: 0}
+  defaultAvatar: {fileID: 0}
+  maxEntries: 5
 --- !u!4 &679255748
 Transform:
   m_ObjectHideFlags: 0

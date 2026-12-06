@@ -70,6 +70,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Programs\InGameSettingController.cs" />
+    <Compile Include="Assets\Programs\Yosua\TutorialManager.cs" />
     <Compile Include="Assets\Programs\IntroManager.cs" />
     <Compile Include="Assets\Programs\MainMenuManager.cs" />
     <Compile Include="Assets\Programs\DraggableCoffee.cs" />
